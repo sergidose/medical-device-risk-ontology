@@ -1,0 +1,816 @@
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
+# 
+# 
+# #################################################################
+# #
+# #    Object Properties
+# #
+# #################################################################
+# 
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#affectsDeviceType
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#affectsDeviceType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#affectsDeviceType> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topObjectProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#affectsDeviceType> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Risk> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#affectsDeviceType> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#DeviceType> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#associatedWithRisk
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#associatedWithRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#associatedWithRisk> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topObjectProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#associatedWithRisk> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Incident> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#associatedWithRisk> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Risk> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#correctsIncident
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#correctsIncident> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#correctsIncident> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topObjectProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#correctsIncident> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#CorrectiveAction> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#correctsIncident> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Incident> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasActionStatus
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasActionStatus> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasActionStatus> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topObjectProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasActionStatus> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#CorrectiveAction> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasActionStatus> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#ActionStatus> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasActionType
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasActionType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasActionType> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topObjectProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasActionType> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#CorrectiveAction> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasActionType> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#CorrectiveActionType> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasDeviceType
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasDeviceType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasDeviceType> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topObjectProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasDeviceType> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MedicalDevice> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasDeviceType> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#DeviceType> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasIncidentType
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasIncidentType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasIncidentType> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topObjectProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasIncidentType> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Incident> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasIncidentType> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#IncidentType> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasManufacturer
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasManufacturer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasManufacturer> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topObjectProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasManufacturer> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MedicalDevice> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasManufacturer> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Manufacturer> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasProbability
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasProbability> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasProbability> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topObjectProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasProbability> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Risk> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasProbability> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#ProbabilityLevel> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasRiskCategory
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasRiskCategory> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasRiskCategory> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topObjectProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasRiskCategory> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Risk> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasRiskCategory> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#RiskCategory> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasRiskClass
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasRiskClass> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasRiskClass> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topObjectProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasRiskClass> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MedicalDevice> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasRiskClass> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#RiskClass> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasSeverity
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasSeverity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasSeverity> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topObjectProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasSeverity> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Risk> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasSeverity> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#SeverityLevel> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#involvesDevice
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#involvesDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#involvesDevice> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topObjectProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#involvesDevice> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Incident> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#involvesDevice> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MedicalDevice> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#locatedInCountry
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#locatedInCountry> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#locatedInCountry> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topObjectProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#locatedInCountry> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Manufacturer> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#locatedInCountry> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Country> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#regulatedUnder
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#regulatedUnder> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#regulatedUnder> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topObjectProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#regulatedUnder> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MedicalDevice> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#regulatedUnder> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Regulation> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#reportedByManufacturer
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#reportedByManufacturer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#reportedByManufacturer> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topObjectProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#reportedByManufacturer> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Incident> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#reportedByManufacturer> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Manufacturer> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#reportedInCountry
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#reportedInCountry> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#reportedInCountry> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topObjectProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#reportedInCountry> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Incident> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#reportedInCountry> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Country> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#supervisedByAuthority
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#supervisedByAuthority> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#supervisedByAuthority> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topObjectProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#supervisedByAuthority> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Manufacturer> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#supervisedByAuthority> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#CompetentAuthority> .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Data properties
+# #
+# #################################################################
+# 
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasActionDate
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasActionDate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasActionDate> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasActionDate> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#CorrectiveAction> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasActionDate> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#dateTime> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasAuthorizationNumber
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasAuthorizationNumber> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasAuthorizationNumber> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasAuthorizationNumber> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Manufacturer> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasAuthorizationNumber> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasClosureDate
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasClosureDate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasClosureDate> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasClosureDate> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#CorrectiveAction> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasClosureDate> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#dateTime> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasContactEmail
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasContactEmail> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasContactEmail> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasContactEmail> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Manufacturer> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasContactEmail> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasCorrectiveActionDescription
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasCorrectiveActionDescription> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasCorrectiveActionDescription> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasCorrectiveActionDescription> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#CorrectiveAction> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasCorrectiveActionDescription> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasCorrectiveActionTaken
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasCorrectiveActionTaken> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasCorrectiveActionTaken> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasCorrectiveActionTaken> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Incident> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasCorrectiveActionTaken> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#boolean> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasCountriesAffected
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasCountriesAffected> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasCountriesAffected> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasCountriesAffected> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#CorrectiveAction> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasCountriesAffected> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasDetectionDate
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasDetectionDate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasDetectionDate> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasDetectionDate> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Incident> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasDetectionDate> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#dateTime> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasDeviceId
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasDeviceId> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasDeviceId> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasDeviceId> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MedicalDevice> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasDeviceId> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasDeviceName
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasDeviceName> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasDeviceName> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasDeviceName> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MedicalDevice> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasDeviceName> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasDevicesAffected
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasDevicesAffected> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasDevicesAffected> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasDevicesAffected> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#CorrectiveAction> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasDevicesAffected> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasEudamedFscaReference
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasEudamedFscaReference> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasEudamedFscaReference> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasEudamedFscaReference> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#CorrectiveAction> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasEudamedFscaReference> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasEudamedSrn
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasEudamedSrn> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasEudamedSrn> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasEudamedSrn> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Manufacturer> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasEudamedSrn> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasEventDate
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasEventDate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasEventDate> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasEventDate> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Incident> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasEventDate> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#dateTime> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasFscaId
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasFscaId> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasFscaId> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasFscaId> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#CorrectiveAction> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasFscaId> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasImdrfCode
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasImdrfCode> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasImdrfCode> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasImdrfCode> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Risk> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasImdrfCode> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasIncidentDescription
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasIncidentDescription> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasIncidentDescription> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasIncidentDescription> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Incident> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasIncidentDescription> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasIncidentId
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasIncidentId> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasIncidentId> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasIncidentId> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Incident> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasIncidentId> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasIntendedPurpose
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasIntendedPurpose> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasIntendedPurpose> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasIntendedPurpose> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MedicalDevice> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasIntendedPurpose> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasManufacturerId
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasManufacturerId> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasManufacturerId> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasManufacturerId> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Manufacturer> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasManufacturerId> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasManufacturerName
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasManufacturerName> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasManufacturerName> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasManufacturerName> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Manufacturer> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasManufacturerName> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasOutcome
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasOutcome> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasOutcome> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasOutcome> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Incident> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasOutcome> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasPatientAge
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasPatientAge> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasPatientAge> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasPatientAge> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Incident> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasPatientAge> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#integer> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasPatientSex
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasPatientSex> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasPatientSex> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasPatientSex> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Incident> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasPatientSex> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasReportDate
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasReportDate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasReportDate> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasReportDate> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Incident> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasReportDate> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#dateTime> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasRiskDescription
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasRiskDescription> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasRiskDescription> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasRiskDescription> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Risk> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasRiskDescription> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasRiskId
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasRiskId> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasRiskId> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasRiskId> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Risk> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasRiskId> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasRiskName
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasRiskName> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasRiskName> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasRiskName> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Risk> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasRiskName> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasScope
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasScope> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasScope> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasScope> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#CorrectiveAction> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasScope> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasUdiDi
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasUdiDi> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasUdiDi> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasUdiDi> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MedicalDevice> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasUdiDi> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#isActive
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#isActive> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#isActive> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#isActive> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MedicalDevice> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#isActive> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#boolean> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#isIVD
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#isIVD> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#isIVD> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#isIVD> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MedicalDevice> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#isIVD> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#boolean> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#isImplantable
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#isImplantable> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#isImplantable> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#isImplantable> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MedicalDevice> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#isImplantable> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#boolean> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#isReusable
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#isReusable> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#isReusable> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#isReusable> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MedicalDevice> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#isReusable> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#boolean> .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Classes
+# #
+# #################################################################
+# 
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#ActionStatus
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#ActionStatus> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#ActionStatus> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Entity> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#ActiveDevice
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#ActiveDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#ActiveDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MedicalDevice> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#CompetentAuthority
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#CompetentAuthority> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#CompetentAuthority> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Entity> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#ContaminationRisk
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#ContaminationRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#ContaminationRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Risk> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#CorrectiveAction
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#CorrectiveAction> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#CorrectiveAction> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Entity> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#CorrectiveAction> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid1 .
+_:genid1 <http://www.w3.org/2002/07/owl#onClass> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Incident> .
+_:genid1 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid1 <http://www.w3.org/2002/07/owl#onProperty> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#correctsIncident> .
+_:genid1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#CorrectiveAction> <http://www.w3.org/2000/01/rdf-schema#comment> "Class used to represent a field safety corrective action linked to a reported incident." .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#CorrectiveAction> <http://www.w3.org/2000/01/rdf-schema#label> "Corrective action" .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#CorrectiveActionType
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#CorrectiveActionType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#CorrectiveActionType> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Entity> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Country
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Country> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Country> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Entity> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#CybersecurityRisk
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#CybersecurityRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#CybersecurityRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Risk> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#DeviceType
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#DeviceType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#DeviceType> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Entity> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#DeviceWithIncident
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#DeviceWithIncident> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#DeviceWithIncident> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MedicalDevice> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#DiagnosticRisk
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#DiagnosticRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#DiagnosticRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Risk> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Entity
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Entity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#HighRiskDevice
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#HighRiskDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#HighRiskDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MedicalDevice> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#ImplantableActiveDevice
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#ImplantableActiveDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#ImplantableActiveDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MedicalDevice> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#ImplantableDevice
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#ImplantableDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#ImplantableDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MedicalDevice> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#InSituCorrection
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#InSituCorrection> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#InSituCorrection> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#CorrectiveAction> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#InVitroDiagnosticDevice
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#InVitroDiagnosticDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#InVitroDiagnosticDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MedicalDevice> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Incident
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Incident> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Incident> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Entity> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Incident> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2 .
+_:genid2 <http://www.w3.org/2002/07/owl#onClass> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Risk> .
+_:genid2 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid2 <http://www.w3.org/2002/07/owl#onProperty> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#associatedWithRisk> .
+_:genid2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Incident> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid3 .
+_:genid3 <http://www.w3.org/2002/07/owl#onClass> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MedicalDevice> .
+_:genid3 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid3 <http://www.w3.org/2002/07/owl#onProperty> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#involvesDevice> .
+_:genid3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Incident> <http://www.w3.org/2000/01/rdf-schema#comment> "Class used to represent a reported incident associated with a medical device." .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Incident> <http://www.w3.org/2000/01/rdf-schema#label> "Incident" .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#IncidentType
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#IncidentType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#IncidentType> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Entity> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#IncidentWithCorrectiveAction
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#IncidentWithCorrectiveAction> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#IncidentWithCorrectiveAction> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Incident> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#InfectionRisk
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#InfectionRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#InfectionRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Risk> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#InjuryRisk
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#InjuryRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#InjuryRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Risk> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MalfunctionRisk
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MalfunctionRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MalfunctionRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Risk> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Manufacturer
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Manufacturer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Manufacturer> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Entity> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MaterialRisk
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MaterialRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MaterialRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Risk> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MedicalDevice
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MedicalDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MedicalDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Entity> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MedicalDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid4 .
+_:genid4 <http://www.w3.org/2002/07/owl#onClass> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Manufacturer> .
+_:genid4 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid4 <http://www.w3.org/2002/07/owl#onProperty> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasManufacturer> .
+_:genid4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MedicalDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid5 .
+_:genid5 <http://www.w3.org/2002/07/owl#onClass> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#RiskClass> .
+_:genid5 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid5 <http://www.w3.org/2002/07/owl#onProperty> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasRiskClass> .
+_:genid5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MedicalDevice> <http://www.w3.org/2000/01/rdf-schema#comment> "Class used to represent a medical device included in the CSV catalogue." .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MedicalDevice> <http://www.w3.org/2000/01/rdf-schema#label> "Medical device" .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MedicalDevice> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <http://dbpedia.org/resource/Medical_device> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#NearMissIncident
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#NearMissIncident> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#NearMissIncident> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Incident> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#NearMissIncident> <http://www.w3.org/2002/07/owl#disjointWith> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#SeriousIncident> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#ProbabilityLevel
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#ProbabilityLevel> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#ProbabilityLevel> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Entity> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#RadiationRisk
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#RadiationRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#RadiationRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Risk> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Recall
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Recall> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Recall> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#CorrectiveAction> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Regulation
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Regulation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Regulation> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Entity> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Risk
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Risk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Risk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Entity> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#RiskCategory
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#RiskCategory> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#RiskCategory> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Entity> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#RiskClass
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#RiskClass> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#RiskClass> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Entity> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#SafetyAlert
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#SafetyAlert> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#SafetyAlert> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#CorrectiveAction> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#SelfTestDevice
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#SelfTestDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#SelfTestDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MedicalDevice> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#SeriousIncident
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#SeriousIncident> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#SeriousIncident> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Incident> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#SeverityLevel
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#SeverityLevel> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#SeverityLevel> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Entity> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#SingleUseDevice
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#SingleUseDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#SingleUseDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MedicalDevice> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#SoftwareRisk
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#SoftwareRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#SoftwareRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Risk> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#UserNotice
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#UserNotice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#UserNotice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#CorrectiveAction> .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Individuals
+# #
+# #################################################################
+# 
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#ClassIII
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#ClassIII> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#ClassIII> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#RiskClass> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#DEV_001
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#DEV_001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#DEV_001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#ImplantableActiveDevice> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#DEV_001> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasManufacturer> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MAN_001> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#DEV_001> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasRiskClass> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#ClassIII> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#DEV_001> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#regulatedUnder> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MDR> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#DEV_001> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasDeviceId> "DEV-001" .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#DEV_001> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasDeviceName> "HeartMate 3 LVAD" .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#DEV_001> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasUdiDi> "(01)00380740009095" .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#DEV_001> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#isActive> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#DEV_001> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#isImplantable> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#FSCA_001
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#FSCA_001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#FSCA_001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#SafetyAlert> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#FSCA_001> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#correctsIncident> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#INC_001> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#FSCA_001> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasActionStatus> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Open> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#FSCA_001> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasActionDate> "2024-02-01T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#FSCA_001> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasFscaId> "FSCA-001" .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#INC_001
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#INC_001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#INC_001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#SeriousIncident> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#INC_001> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#associatedWithRisk> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#RSK_003> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#INC_001> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#involvesDevice> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#DEV_001> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#INC_001> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#reportedByManufacturer> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MAN_001> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#INC_001> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasCorrectiveActionTaken> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#INC_001> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasIncidentId> "INC-001" .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#INC_001> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasReportDate> "2024-01-15T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#ImplantableActiveDevice
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#ImplantableActiveDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Ireland
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Ireland> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Ireland> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Country> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Ireland> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <http://dbpedia.org/resource/Republic_of_Ireland> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MAN_001
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MAN_001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MAN_001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Manufacturer> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MAN_001> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#locatedInCountry> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Ireland> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MAN_001> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasEudamedSrn> "IE-MF-000000001" .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MAN_001> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasManufacturerId> "MAN-001" .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MAN_001> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasManufacturerName> "Medtronic plc" .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MAN_001> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <http://dbpedia.org/resource/Medtronic> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MDR
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MDR> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MDR> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Regulation> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Open
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Open> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Open> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#ActionStatus> .
+# 
+# http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#RSK_003
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#RSK_003> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#RSK_003> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Risk> .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#RSK_003> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasImdrfCode> "A1501" .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#RSK_003> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasRiskId> "RSK-003" .
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#RSK_003> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasRiskName> "Thrombosis - device-related" .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    General axioms
+# #
+# #################################################################
+# 
+# 
+_:genid6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AllDisjointClasses> .
+_:genid6 <http://www.w3.org/2002/07/owl#members> _:genid22 .
+_:genid22 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid21 .
+_:genid21 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid20 .
+_:genid20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid19 .
+_:genid19 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid18 .
+_:genid18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid17 .
+_:genid17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid16 .
+_:genid16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid15 .
+_:genid15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid14 .
+_:genid14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid13 .
+_:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid12 .
+_:genid12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid11 .
+_:genid11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid10 .
+_:genid10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid9 .
+_:genid9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid8 .
+_:genid8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid7 .
+_:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#SeverityLevel> .
+_:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#RiskClass> .
+_:genid8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#RiskCategory> .
+_:genid9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Risk> .
+_:genid10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Regulation> .
+_:genid11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#ProbabilityLevel> .
+_:genid12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MedicalDevice> .
+_:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Manufacturer> .
+_:genid14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#IncidentType> .
+_:genid15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Incident> .
+_:genid16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#DeviceType> .
+_:genid17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Country> .
+_:genid18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid19 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#CorrectiveActionType> .
+_:genid19 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#CorrectiveAction> .
+_:genid20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid21 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#CompetentAuthority> .
+_:genid21 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid22 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#ActionStatus> .
+_:genid22 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+# 
+_:genid23 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AllDisjointClasses> .
+_:genid23 <http://www.w3.org/2002/07/owl#members> _:genid29 .
+_:genid29 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid28 .
+_:genid28 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid27 .
+_:genid27 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid26 .
+_:genid26 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid25 .
+_:genid25 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid24 .
+_:genid24 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid24 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#SingleUseDevice> .
+_:genid24 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid25 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#SelfTestDevice> .
+_:genid25 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid26 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#InVitroDiagnosticDevice> .
+_:genid26 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid27 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#ImplantableDevice> .
+_:genid27 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid28 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#ImplantableActiveDevice> .
+_:genid28 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid29 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#ActiveDevice> .
+_:genid29 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+# 
+_:genid30 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AllDisjointClasses> .
+_:genid30 <http://www.w3.org/2002/07/owl#members> _:genid39 .
+_:genid39 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid38 .
+_:genid38 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid37 .
+_:genid37 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid36 .
+_:genid36 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid35 .
+_:genid35 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid34 .
+_:genid34 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid33 .
+_:genid33 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid32 .
+_:genid32 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid31 .
+_:genid31 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid31 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#SoftwareRisk> .
+_:genid31 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid32 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#RadiationRisk> .
+_:genid32 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid33 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MaterialRisk> .
+_:genid33 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid34 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MalfunctionRisk> .
+_:genid34 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid35 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#InjuryRisk> .
+_:genid35 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid36 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#InfectionRisk> .
+_:genid36 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid37 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#DiagnosticRisk> .
+_:genid37 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid38 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#CybersecurityRisk> .
+_:genid38 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid39 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#ContaminationRisk> .
+_:genid39 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+# 
+_:genid40 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AllDisjointClasses> .
+_:genid40 <http://www.w3.org/2002/07/owl#members> _:genid44 .
+_:genid44 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid43 .
+_:genid43 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid42 .
+_:genid42 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid41 .
+_:genid41 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid41 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#UserNotice> .
+_:genid41 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid42 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#SafetyAlert> .
+_:genid42 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid43 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Recall> .
+_:genid43 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid44 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#InSituCorrection> .
+_:genid44 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Rules
+# #
+# #################################################################
+# 
+# 
+<urn:swrl:var#a> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#Variable> .
+<urn:swrl:var#i> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#Variable> .
+<urn:swrl:var#d> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#Variable> .
+_:genid45 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#Imp> .
+_:genid45 <http://www.w3.org/2003/11/swrl#body> _:genid48 .
+_:genid48 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid46 .
+_:genid46 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid46 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid47 .
+_:genid47 <http://www.w3.org/2003/11/swrl#argument2> <urn:swrl:var#i> .
+_:genid47 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#a> .
+_:genid47 <http://www.w3.org/2003/11/swrl#propertyPredicate> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#correctsIncident> .
+_:genid47 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#IndividualPropertyAtom> .
+_:genid46 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid48 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid49 .
+_:genid49 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#a> .
+_:genid49 <http://www.w3.org/2003/11/swrl#classPredicate> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#CorrectiveAction> .
+_:genid49 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#ClassAtom> .
+_:genid48 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid45 <http://www.w3.org/2003/11/swrl#head> _:genid50 .
+_:genid50 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid50 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid51 .
+_:genid51 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#i> .
+_:genid51 <http://www.w3.org/2003/11/swrl#classPredicate> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#IncidentWithCorrectiveAction> .
+_:genid51 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#ClassAtom> .
+_:genid50 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid52 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#Imp> .
+_:genid52 <http://www.w3.org/2003/11/swrl#body> _:genid55 .
+_:genid55 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid53 .
+_:genid53 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid53 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid54 .
+_:genid54 <http://www.w3.org/2003/11/swrl#argument2> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#ClassIII> .
+_:genid54 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#d> .
+_:genid54 <http://www.w3.org/2003/11/swrl#propertyPredicate> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasRiskClass> .
+_:genid54 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#IndividualPropertyAtom> .
+_:genid53 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid55 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid56 .
+_:genid56 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#d> .
+_:genid56 <http://www.w3.org/2003/11/swrl#classPredicate> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MedicalDevice> .
+_:genid56 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#ClassAtom> .
+_:genid55 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid52 <http://www.w3.org/2003/11/swrl#head> _:genid57 .
+_:genid57 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid57 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid58 .
+_:genid58 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#d> .
+_:genid58 <http://www.w3.org/2003/11/swrl#classPredicate> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#HighRiskDevice> .
+_:genid58 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#ClassAtom> .
+_:genid57 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid59 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#Imp> .
+_:genid59 <http://www.w3.org/2003/11/swrl#body> _:genid62 .
+_:genid62 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid60 .
+_:genid60 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid60 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid61 .
+_:genid61 <http://www.w3.org/2003/11/swrl#argument2> <urn:swrl:var#d> .
+_:genid61 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#i> .
+_:genid61 <http://www.w3.org/2003/11/swrl#propertyPredicate> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#involvesDevice> .
+_:genid61 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#IndividualPropertyAtom> .
+_:genid60 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid62 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid63 .
+_:genid63 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#i> .
+_:genid63 <http://www.w3.org/2003/11/swrl#classPredicate> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Incident> .
+_:genid63 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#ClassAtom> .
+_:genid62 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid59 <http://www.w3.org/2003/11/swrl#head> _:genid64 .
+_:genid64 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid64 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid65 .
+_:genid65 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#d> .
+_:genid65 <http://www.w3.org/2003/11/swrl#classPredicate> <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#DeviceWithIncident> .
+_:genid65 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#ClassAtom> .
+_:genid64 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+# Generated by the OWL API (version 5.1.18) https://github.com/owlcs/owlapi/

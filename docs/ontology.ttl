@@ -1,0 +1,845 @@
+@prefix : <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@base <http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#> .
+
+<http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5> rdf:type owl:Ontology .
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#affectsDeviceType
+:affectsDeviceType rdf:type owl:ObjectProperty ;
+                   rdfs:subPropertyOf owl:topObjectProperty ;
+                   rdfs:domain :Risk ;
+                   rdfs:range :DeviceType .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#associatedWithRisk
+:associatedWithRisk rdf:type owl:ObjectProperty ;
+                    rdfs:subPropertyOf owl:topObjectProperty ;
+                    rdfs:domain :Incident ;
+                    rdfs:range :Risk .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#correctsIncident
+:correctsIncident rdf:type owl:ObjectProperty ;
+                  rdfs:subPropertyOf owl:topObjectProperty ;
+                  rdfs:domain :CorrectiveAction ;
+                  rdfs:range :Incident .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasActionStatus
+:hasActionStatus rdf:type owl:ObjectProperty ;
+                 rdfs:subPropertyOf owl:topObjectProperty ;
+                 rdfs:domain :CorrectiveAction ;
+                 rdfs:range :ActionStatus .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasActionType
+:hasActionType rdf:type owl:ObjectProperty ;
+               rdfs:subPropertyOf owl:topObjectProperty ;
+               rdfs:domain :CorrectiveAction ;
+               rdfs:range :CorrectiveActionType .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasDeviceType
+:hasDeviceType rdf:type owl:ObjectProperty ;
+               rdfs:subPropertyOf owl:topObjectProperty ;
+               rdfs:domain :MedicalDevice ;
+               rdfs:range :DeviceType .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasIncidentType
+:hasIncidentType rdf:type owl:ObjectProperty ;
+                 rdfs:subPropertyOf owl:topObjectProperty ;
+                 rdfs:domain :Incident ;
+                 rdfs:range :IncidentType .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasManufacturer
+:hasManufacturer rdf:type owl:ObjectProperty ;
+                 rdfs:subPropertyOf owl:topObjectProperty ;
+                 rdfs:domain :MedicalDevice ;
+                 rdfs:range :Manufacturer .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasProbability
+:hasProbability rdf:type owl:ObjectProperty ;
+                rdfs:subPropertyOf owl:topObjectProperty ;
+                rdfs:domain :Risk ;
+                rdfs:range :ProbabilityLevel .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasRiskCategory
+:hasRiskCategory rdf:type owl:ObjectProperty ;
+                 rdfs:subPropertyOf owl:topObjectProperty ;
+                 rdfs:domain :Risk ;
+                 rdfs:range :RiskCategory .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasRiskClass
+:hasRiskClass rdf:type owl:ObjectProperty ;
+              rdfs:subPropertyOf owl:topObjectProperty ;
+              rdfs:domain :MedicalDevice ;
+              rdfs:range :RiskClass .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasSeverity
+:hasSeverity rdf:type owl:ObjectProperty ;
+             rdfs:subPropertyOf owl:topObjectProperty ;
+             rdfs:domain :Risk ;
+             rdfs:range :SeverityLevel .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#involvesDevice
+:involvesDevice rdf:type owl:ObjectProperty ;
+                rdfs:subPropertyOf owl:topObjectProperty ;
+                rdfs:domain :Incident ;
+                rdfs:range :MedicalDevice .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#locatedInCountry
+:locatedInCountry rdf:type owl:ObjectProperty ;
+                  rdfs:subPropertyOf owl:topObjectProperty ;
+                  rdfs:domain :Manufacturer ;
+                  rdfs:range :Country .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#regulatedUnder
+:regulatedUnder rdf:type owl:ObjectProperty ;
+                rdfs:subPropertyOf owl:topObjectProperty ;
+                rdfs:domain :MedicalDevice ;
+                rdfs:range :Regulation .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#reportedByManufacturer
+:reportedByManufacturer rdf:type owl:ObjectProperty ;
+                        rdfs:subPropertyOf owl:topObjectProperty ;
+                        rdfs:domain :Incident ;
+                        rdfs:range :Manufacturer .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#reportedInCountry
+:reportedInCountry rdf:type owl:ObjectProperty ;
+                   rdfs:subPropertyOf owl:topObjectProperty ;
+                   rdfs:domain :Incident ;
+                   rdfs:range :Country .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#supervisedByAuthority
+:supervisedByAuthority rdf:type owl:ObjectProperty ;
+                       rdfs:subPropertyOf owl:topObjectProperty ;
+                       rdfs:domain :Manufacturer ;
+                       rdfs:range :CompetentAuthority .
+
+
+#################################################################
+#    Data properties
+#################################################################
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasActionDate
+:hasActionDate rdf:type owl:DatatypeProperty ;
+               rdfs:subPropertyOf owl:topDataProperty ;
+               rdfs:domain :CorrectiveAction ;
+               rdfs:range xsd:dateTime .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasAuthorizationNumber
+:hasAuthorizationNumber rdf:type owl:DatatypeProperty ;
+                        rdfs:subPropertyOf owl:topDataProperty ;
+                        rdfs:domain :Manufacturer ;
+                        rdfs:range xsd:string .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasClosureDate
+:hasClosureDate rdf:type owl:DatatypeProperty ;
+                rdfs:subPropertyOf owl:topDataProperty ;
+                rdfs:domain :CorrectiveAction ;
+                rdfs:range xsd:dateTime .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasContactEmail
+:hasContactEmail rdf:type owl:DatatypeProperty ;
+                 rdfs:subPropertyOf owl:topDataProperty ;
+                 rdfs:domain :Manufacturer ;
+                 rdfs:range xsd:string .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasCorrectiveActionDescription
+:hasCorrectiveActionDescription rdf:type owl:DatatypeProperty ;
+                                rdfs:subPropertyOf owl:topDataProperty ;
+                                rdfs:domain :CorrectiveAction ;
+                                rdfs:range xsd:string .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasCorrectiveActionTaken
+:hasCorrectiveActionTaken rdf:type owl:DatatypeProperty ;
+                          rdfs:subPropertyOf owl:topDataProperty ;
+                          rdfs:domain :Incident ;
+                          rdfs:range xsd:boolean .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasCountriesAffected
+:hasCountriesAffected rdf:type owl:DatatypeProperty ;
+                      rdfs:subPropertyOf owl:topDataProperty ;
+                      rdfs:domain :CorrectiveAction ;
+                      rdfs:range xsd:string .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasDetectionDate
+:hasDetectionDate rdf:type owl:DatatypeProperty ;
+                  rdfs:subPropertyOf owl:topDataProperty ;
+                  rdfs:domain :Incident ;
+                  rdfs:range xsd:dateTime .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasDeviceId
+:hasDeviceId rdf:type owl:DatatypeProperty ;
+             rdfs:subPropertyOf owl:topDataProperty ;
+             rdfs:domain :MedicalDevice ;
+             rdfs:range xsd:string .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasDeviceName
+:hasDeviceName rdf:type owl:DatatypeProperty ;
+               rdfs:subPropertyOf owl:topDataProperty ;
+               rdfs:domain :MedicalDevice ;
+               rdfs:range xsd:string .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasDevicesAffected
+:hasDevicesAffected rdf:type owl:DatatypeProperty ;
+                    rdfs:subPropertyOf owl:topDataProperty ;
+                    rdfs:domain :CorrectiveAction ;
+                    rdfs:range xsd:string .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasEudamedFscaReference
+:hasEudamedFscaReference rdf:type owl:DatatypeProperty ;
+                         rdfs:subPropertyOf owl:topDataProperty ;
+                         rdfs:domain :CorrectiveAction ;
+                         rdfs:range xsd:string .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasEudamedSrn
+:hasEudamedSrn rdf:type owl:DatatypeProperty ;
+               rdfs:subPropertyOf owl:topDataProperty ;
+               rdfs:domain :Manufacturer ;
+               rdfs:range xsd:string .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasEventDate
+:hasEventDate rdf:type owl:DatatypeProperty ;
+              rdfs:subPropertyOf owl:topDataProperty ;
+              rdfs:domain :Incident ;
+              rdfs:range xsd:dateTime .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasFscaId
+:hasFscaId rdf:type owl:DatatypeProperty ;
+           rdfs:subPropertyOf owl:topDataProperty ;
+           rdfs:domain :CorrectiveAction ;
+           rdfs:range xsd:string .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasImdrfCode
+:hasImdrfCode rdf:type owl:DatatypeProperty ;
+              rdfs:subPropertyOf owl:topDataProperty ;
+              rdfs:domain :Risk ;
+              rdfs:range xsd:string .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasIncidentDescription
+:hasIncidentDescription rdf:type owl:DatatypeProperty ;
+                        rdfs:subPropertyOf owl:topDataProperty ;
+                        rdfs:domain :Incident ;
+                        rdfs:range xsd:string .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasIncidentId
+:hasIncidentId rdf:type owl:DatatypeProperty ;
+               rdfs:subPropertyOf owl:topDataProperty ;
+               rdfs:domain :Incident ;
+               rdfs:range xsd:string .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasIntendedPurpose
+:hasIntendedPurpose rdf:type owl:DatatypeProperty ;
+                    rdfs:subPropertyOf owl:topDataProperty ;
+                    rdfs:domain :MedicalDevice ;
+                    rdfs:range xsd:string .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasManufacturerId
+:hasManufacturerId rdf:type owl:DatatypeProperty ;
+                   rdfs:subPropertyOf owl:topDataProperty ;
+                   rdfs:domain :Manufacturer ;
+                   rdfs:range xsd:string .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasManufacturerName
+:hasManufacturerName rdf:type owl:DatatypeProperty ;
+                     rdfs:subPropertyOf owl:topDataProperty ;
+                     rdfs:domain :Manufacturer ;
+                     rdfs:range xsd:string .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasOutcome
+:hasOutcome rdf:type owl:DatatypeProperty ;
+            rdfs:subPropertyOf owl:topDataProperty ;
+            rdfs:domain :Incident ;
+            rdfs:range xsd:string .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasPatientAge
+:hasPatientAge rdf:type owl:DatatypeProperty ;
+               rdfs:subPropertyOf owl:topDataProperty ;
+               rdfs:domain :Incident ;
+               rdfs:range xsd:integer .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasPatientSex
+:hasPatientSex rdf:type owl:DatatypeProperty ;
+               rdfs:subPropertyOf owl:topDataProperty ;
+               rdfs:domain :Incident ;
+               rdfs:range xsd:string .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasReportDate
+:hasReportDate rdf:type owl:DatatypeProperty ;
+               rdfs:subPropertyOf owl:topDataProperty ;
+               rdfs:domain :Incident ;
+               rdfs:range xsd:dateTime .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasRiskDescription
+:hasRiskDescription rdf:type owl:DatatypeProperty ;
+                    rdfs:subPropertyOf owl:topDataProperty ;
+                    rdfs:domain :Risk ;
+                    rdfs:range xsd:string .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasRiskId
+:hasRiskId rdf:type owl:DatatypeProperty ;
+           rdfs:subPropertyOf owl:topDataProperty ;
+           rdfs:domain :Risk ;
+           rdfs:range xsd:string .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasRiskName
+:hasRiskName rdf:type owl:DatatypeProperty ;
+             rdfs:subPropertyOf owl:topDataProperty ;
+             rdfs:domain :Risk ;
+             rdfs:range xsd:string .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasScope
+:hasScope rdf:type owl:DatatypeProperty ;
+          rdfs:subPropertyOf owl:topDataProperty ;
+          rdfs:domain :CorrectiveAction ;
+          rdfs:range xsd:string .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasUdiDi
+:hasUdiDi rdf:type owl:DatatypeProperty ;
+          rdfs:subPropertyOf owl:topDataProperty ;
+          rdfs:domain :MedicalDevice ;
+          rdfs:range xsd:string .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#isActive
+:isActive rdf:type owl:DatatypeProperty ;
+          rdfs:subPropertyOf owl:topDataProperty ;
+          rdfs:domain :MedicalDevice ;
+          rdfs:range xsd:boolean .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#isIVD
+:isIVD rdf:type owl:DatatypeProperty ;
+       rdfs:subPropertyOf owl:topDataProperty ;
+       rdfs:domain :MedicalDevice ;
+       rdfs:range xsd:boolean .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#isImplantable
+:isImplantable rdf:type owl:DatatypeProperty ;
+               rdfs:subPropertyOf owl:topDataProperty ;
+               rdfs:domain :MedicalDevice ;
+               rdfs:range xsd:boolean .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#isReusable
+:isReusable rdf:type owl:DatatypeProperty ;
+            rdfs:subPropertyOf owl:topDataProperty ;
+            rdfs:domain :MedicalDevice ;
+            rdfs:range xsd:boolean .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#ActionStatus
+:ActionStatus rdf:type owl:Class ;
+              rdfs:subClassOf :Entity .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#ActiveDevice
+:ActiveDevice rdf:type owl:Class ;
+              rdfs:subClassOf :MedicalDevice .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#CompetentAuthority
+:CompetentAuthority rdf:type owl:Class ;
+                    rdfs:subClassOf :Entity .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#ContaminationRisk
+:ContaminationRisk rdf:type owl:Class ;
+                   rdfs:subClassOf :Risk .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#CorrectiveAction
+:CorrectiveAction rdf:type owl:Class ;
+                  rdfs:subClassOf :Entity ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty :correctsIncident ;
+                                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                    owl:onClass :Incident
+                                  ] ;
+                  rdfs:comment "Class used to represent a field safety corrective action linked to a reported incident." ;
+                  rdfs:label "Corrective action" .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#CorrectiveActionType
+:CorrectiveActionType rdf:type owl:Class ;
+                      rdfs:subClassOf :Entity .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Country
+:Country rdf:type owl:Class ;
+         rdfs:subClassOf :Entity .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#CybersecurityRisk
+:CybersecurityRisk rdf:type owl:Class ;
+                   rdfs:subClassOf :Risk .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#DeviceType
+:DeviceType rdf:type owl:Class ;
+            rdfs:subClassOf :Entity .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#DeviceWithIncident
+:DeviceWithIncident rdf:type owl:Class ;
+                    rdfs:subClassOf :MedicalDevice .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#DiagnosticRisk
+:DiagnosticRisk rdf:type owl:Class ;
+                rdfs:subClassOf :Risk .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Entity
+:Entity rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#HighRiskDevice
+:HighRiskDevice rdf:type owl:Class ;
+                rdfs:subClassOf :MedicalDevice .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#ImplantableActiveDevice
+:ImplantableActiveDevice rdf:type owl:Class ;
+                         rdfs:subClassOf :MedicalDevice .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#ImplantableDevice
+:ImplantableDevice rdf:type owl:Class ;
+                   rdfs:subClassOf :MedicalDevice .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#InSituCorrection
+:InSituCorrection rdf:type owl:Class ;
+                  rdfs:subClassOf :CorrectiveAction .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#InVitroDiagnosticDevice
+:InVitroDiagnosticDevice rdf:type owl:Class ;
+                         rdfs:subClassOf :MedicalDevice .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Incident
+:Incident rdf:type owl:Class ;
+          rdfs:subClassOf :Entity ,
+                          [ rdf:type owl:Restriction ;
+                            owl:onProperty :associatedWithRisk ;
+                            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                            owl:onClass :Risk
+                          ] ,
+                          [ rdf:type owl:Restriction ;
+                            owl:onProperty :involvesDevice ;
+                            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                            owl:onClass :MedicalDevice
+                          ] ;
+          rdfs:comment "Class used to represent a reported incident associated with a medical device." ;
+          rdfs:label "Incident" .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#IncidentType
+:IncidentType rdf:type owl:Class ;
+              rdfs:subClassOf :Entity .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#IncidentWithCorrectiveAction
+:IncidentWithCorrectiveAction rdf:type owl:Class ;
+                              rdfs:subClassOf :Incident .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#InfectionRisk
+:InfectionRisk rdf:type owl:Class ;
+               rdfs:subClassOf :Risk .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#InjuryRisk
+:InjuryRisk rdf:type owl:Class ;
+            rdfs:subClassOf :Risk .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MalfunctionRisk
+:MalfunctionRisk rdf:type owl:Class ;
+                 rdfs:subClassOf :Risk .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Manufacturer
+:Manufacturer rdf:type owl:Class ;
+              rdfs:subClassOf :Entity .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MaterialRisk
+:MaterialRisk rdf:type owl:Class ;
+              rdfs:subClassOf :Risk .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MedicalDevice
+:MedicalDevice rdf:type owl:Class ;
+               rdfs:subClassOf :Entity ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :hasManufacturer ;
+                                 owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                 owl:onClass :Manufacturer
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :hasRiskClass ;
+                                 owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                 owl:onClass :RiskClass
+                               ] ;
+               rdfs:comment "Class used to represent a medical device included in the CSV catalogue." ;
+               rdfs:label "Medical device" ;
+               rdfs:seeAlso <http://dbpedia.org/resource/Medical_device> .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#NearMissIncident
+:NearMissIncident rdf:type owl:Class ;
+                  rdfs:subClassOf :Incident ;
+                  owl:disjointWith :SeriousIncident .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#ProbabilityLevel
+:ProbabilityLevel rdf:type owl:Class ;
+                  rdfs:subClassOf :Entity .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#RadiationRisk
+:RadiationRisk rdf:type owl:Class ;
+               rdfs:subClassOf :Risk .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Recall
+:Recall rdf:type owl:Class ;
+        rdfs:subClassOf :CorrectiveAction .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Regulation
+:Regulation rdf:type owl:Class ;
+            rdfs:subClassOf :Entity .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Risk
+:Risk rdf:type owl:Class ;
+      rdfs:subClassOf :Entity .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#RiskCategory
+:RiskCategory rdf:type owl:Class ;
+              rdfs:subClassOf :Entity .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#RiskClass
+:RiskClass rdf:type owl:Class ;
+           rdfs:subClassOf :Entity .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#SafetyAlert
+:SafetyAlert rdf:type owl:Class ;
+             rdfs:subClassOf :CorrectiveAction .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#SelfTestDevice
+:SelfTestDevice rdf:type owl:Class ;
+                rdfs:subClassOf :MedicalDevice .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#SeriousIncident
+:SeriousIncident rdf:type owl:Class ;
+                 rdfs:subClassOf :Incident .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#SeverityLevel
+:SeverityLevel rdf:type owl:Class ;
+               rdfs:subClassOf :Entity .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#SingleUseDevice
+:SingleUseDevice rdf:type owl:Class ;
+                 rdfs:subClassOf :MedicalDevice .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#SoftwareRisk
+:SoftwareRisk rdf:type owl:Class ;
+              rdfs:subClassOf :Risk .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#UserNotice
+:UserNotice rdf:type owl:Class ;
+            rdfs:subClassOf :CorrectiveAction .
+
+
+#################################################################
+#    Individuals
+#################################################################
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#ClassIII
+:ClassIII rdf:type owl:NamedIndividual ,
+                   :RiskClass .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#DEV_001
+:DEV_001 rdf:type owl:NamedIndividual ,
+                  :ImplantableActiveDevice ;
+         :hasManufacturer :MAN_001 ;
+         :hasRiskClass :ClassIII ;
+         :regulatedUnder :MDR ;
+         :hasDeviceId "DEV-001" ;
+         :hasDeviceName "HeartMate 3 LVAD" ;
+         :hasUdiDi "(01)00380740009095" ;
+         :isActive "true"^^xsd:boolean ;
+         :isImplantable "true"^^xsd:boolean .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#FSCA_001
+:FSCA_001 rdf:type owl:NamedIndividual ,
+                   :SafetyAlert ;
+          :correctsIncident :INC_001 ;
+          :hasActionStatus :Open ;
+          :hasActionDate "2024-02-01T00:00:00"^^xsd:dateTime ;
+          :hasFscaId "FSCA-001" .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#INC_001
+:INC_001 rdf:type owl:NamedIndividual ,
+                  :SeriousIncident ;
+         :associatedWithRisk :RSK_003 ;
+         :involvesDevice :DEV_001 ;
+         :reportedByManufacturer :MAN_001 ;
+         :hasCorrectiveActionTaken "true"^^xsd:boolean ;
+         :hasIncidentId "INC-001" ;
+         :hasReportDate "2024-01-15T00:00:00"^^xsd:dateTime .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#ImplantableActiveDevice
+:ImplantableActiveDevice rdf:type owl:NamedIndividual .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Ireland
+:Ireland rdf:type owl:NamedIndividual ,
+                  :Country ;
+         rdfs:seeAlso <http://dbpedia.org/resource/Republic_of_Ireland> .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MAN_001
+:MAN_001 rdf:type owl:NamedIndividual ,
+                  :Manufacturer ;
+         :locatedInCountry :Ireland ;
+         :hasEudamedSrn "IE-MF-000000001" ;
+         :hasManufacturerId "MAN-001" ;
+         :hasManufacturerName "Medtronic plc" ;
+         rdfs:seeAlso <http://dbpedia.org/resource/Medtronic> .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MDR
+:MDR rdf:type owl:NamedIndividual ,
+              :Regulation .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Open
+:Open rdf:type owl:NamedIndividual ,
+               :ActionStatus .
+
+
+###  http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#RSK_003
+:RSK_003 rdf:type owl:NamedIndividual ,
+                  :Risk ;
+         :hasImdrfCode "A1501" ;
+         :hasRiskId "RSK-003" ;
+         :hasRiskName "Thrombosis - device-related" .
+
+
+#################################################################
+#    General axioms
+#################################################################
+
+[ rdf:type owl:AllDisjointClasses ;
+  owl:members ( :ActionStatus
+                :CompetentAuthority
+                :CorrectiveAction
+                :CorrectiveActionType
+                :Country
+                :DeviceType
+                :Incident
+                :IncidentType
+                :Manufacturer
+                :MedicalDevice
+                :ProbabilityLevel
+                :Regulation
+                :Risk
+                :RiskCategory
+                :RiskClass
+                :SeverityLevel
+              )
+] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+  owl:members ( :ActiveDevice
+                :ImplantableActiveDevice
+                :ImplantableDevice
+                :InVitroDiagnosticDevice
+                :SelfTestDevice
+                :SingleUseDevice
+              )
+] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+  owl:members ( :ContaminationRisk
+                :CybersecurityRisk
+                :DiagnosticRisk
+                :InfectionRisk
+                :InjuryRisk
+                :MalfunctionRisk
+                :MaterialRisk
+                :RadiationRisk
+                :SoftwareRisk
+              )
+] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+  owl:members ( :InSituCorrection
+                :Recall
+                :SafetyAlert
+                :UserNotice
+              )
+] .
+
+
+#################################################################
+#    Rules
+#################################################################
+
+<urn:swrl:var#a> rdf:type <http://www.w3.org/2003/11/swrl#Variable> .
+
+<urn:swrl:var#i> rdf:type <http://www.w3.org/2003/11/swrl#Variable> .
+
+<urn:swrl:var#d> rdf:type <http://www.w3.org/2003/11/swrl#Variable> .
+
+[ rdf:type <http://www.w3.org/2003/11/swrl#Imp> ;
+   <http://www.w3.org/2003/11/swrl#body> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#ClassAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#classPredicate> :CorrectiveAction ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#a>
+                                                     ] ;
+                                           rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                      rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#IndividualPropertyAtom> ;
+                                                                  <http://www.w3.org/2003/11/swrl#propertyPredicate> :correctsIncident ;
+                                                                  <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#a> ;
+                                                                  <http://www.w3.org/2003/11/swrl#argument2> <urn:swrl:var#i>
+                                                                ] ;
+                                                      rdf:rest rdf:nil
+                                                    ]
+                                         ] ;
+   <http://www.w3.org/2003/11/swrl#head> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#ClassAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#classPredicate> :IncidentWithCorrectiveAction ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#i>
+                                                     ] ;
+                                           rdf:rest rdf:nil
+                                         ]
+ ] .
+
+[ rdf:type <http://www.w3.org/2003/11/swrl#Imp> ;
+   <http://www.w3.org/2003/11/swrl#body> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#ClassAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#classPredicate> :MedicalDevice ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#d>
+                                                     ] ;
+                                           rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                      rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#IndividualPropertyAtom> ;
+                                                                  <http://www.w3.org/2003/11/swrl#propertyPredicate> :hasRiskClass ;
+                                                                  <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#d> ;
+                                                                  <http://www.w3.org/2003/11/swrl#argument2> :ClassIII
+                                                                ] ;
+                                                      rdf:rest rdf:nil
+                                                    ]
+                                         ] ;
+   <http://www.w3.org/2003/11/swrl#head> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#ClassAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#classPredicate> :HighRiskDevice ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#d>
+                                                     ] ;
+                                           rdf:rest rdf:nil
+                                         ]
+ ] .
+
+[ rdf:type <http://www.w3.org/2003/11/swrl#Imp> ;
+   <http://www.w3.org/2003/11/swrl#body> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#ClassAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#classPredicate> :Incident ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#i>
+                                                     ] ;
+                                           rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                      rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#IndividualPropertyAtom> ;
+                                                                  <http://www.w3.org/2003/11/swrl#propertyPredicate> :involvesDevice ;
+                                                                  <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#i> ;
+                                                                  <http://www.w3.org/2003/11/swrl#argument2> <urn:swrl:var#d>
+                                                                ] ;
+                                                      rdf:rest rdf:nil
+                                                    ]
+                                         ] ;
+   <http://www.w3.org/2003/11/swrl#head> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#ClassAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#classPredicate> :DeviceWithIncident ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#d>
+                                                     ] ;
+                                           rdf:rest rdf:nil
+                                         ]
+ ] .
+
+###  Generated by the OWL API (version 5.1.18) https://github.com/owlcs/owlapi/

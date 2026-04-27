@@ -1,0 +1,1348 @@
+[ {
+  "@id" : "_:genid1",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onClass" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Incident"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#correctsIncident"
+  } ],
+  "http://www.w3.org/2002/07/owl#qualifiedCardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ]
+}, {
+  "@id" : "_:genid2",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onClass" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Risk"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#associatedWithRisk"
+  } ],
+  "http://www.w3.org/2002/07/owl#qualifiedCardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ]
+}, {
+  "@id" : "_:genid23",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AllDisjointClasses" ],
+  "http://www.w3.org/2002/07/owl#members" : [ {
+    "@list" : [ {
+      "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#ActiveDevice"
+    }, {
+      "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#ImplantableActiveDevice"
+    }, {
+      "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#ImplantableDevice"
+    }, {
+      "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#InVitroDiagnosticDevice"
+    }, {
+      "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#SelfTestDevice"
+    }, {
+      "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#SingleUseDevice"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid3",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onClass" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MedicalDevice"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#involvesDevice"
+  } ],
+  "http://www.w3.org/2002/07/owl#qualifiedCardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ]
+}, {
+  "@id" : "_:genid30",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AllDisjointClasses" ],
+  "http://www.w3.org/2002/07/owl#members" : [ {
+    "@list" : [ {
+      "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#ContaminationRisk"
+    }, {
+      "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#CybersecurityRisk"
+    }, {
+      "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#DiagnosticRisk"
+    }, {
+      "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#InfectionRisk"
+    }, {
+      "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#InjuryRisk"
+    }, {
+      "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MalfunctionRisk"
+    }, {
+      "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MaterialRisk"
+    }, {
+      "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#RadiationRisk"
+    }, {
+      "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#SoftwareRisk"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid4",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onClass" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Manufacturer"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasManufacturer"
+  } ],
+  "http://www.w3.org/2002/07/owl#qualifiedCardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ]
+}, {
+  "@id" : "_:genid40",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AllDisjointClasses" ],
+  "http://www.w3.org/2002/07/owl#members" : [ {
+    "@list" : [ {
+      "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#InSituCorrection"
+    }, {
+      "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Recall"
+    }, {
+      "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#SafetyAlert"
+    }, {
+      "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#UserNotice"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid45",
+  "@type" : [ "http://www.w3.org/2003/11/swrl#Imp" ],
+  "http://www.w3.org/2003/11/swrl#body" : [ {
+    "@list" : [ {
+      "@id" : "_:genid49"
+    }, {
+      "@id" : "_:genid47"
+    } ]
+  } ],
+  "http://www.w3.org/2003/11/swrl#head" : [ {
+    "@list" : [ {
+      "@id" : "_:genid51"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid47",
+  "@type" : [ "http://www.w3.org/2003/11/swrl#IndividualPropertyAtom" ],
+  "http://www.w3.org/2003/11/swrl#argument1" : [ {
+    "@id" : "urn:swrl:var#a"
+  } ],
+  "http://www.w3.org/2003/11/swrl#argument2" : [ {
+    "@id" : "urn:swrl:var#i"
+  } ],
+  "http://www.w3.org/2003/11/swrl#propertyPredicate" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#correctsIncident"
+  } ]
+}, {
+  "@id" : "_:genid49",
+  "@type" : [ "http://www.w3.org/2003/11/swrl#ClassAtom" ],
+  "http://www.w3.org/2003/11/swrl#argument1" : [ {
+    "@id" : "urn:swrl:var#a"
+  } ],
+  "http://www.w3.org/2003/11/swrl#classPredicate" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#CorrectiveAction"
+  } ]
+}, {
+  "@id" : "_:genid5",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onClass" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#RiskClass"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasRiskClass"
+  } ],
+  "http://www.w3.org/2002/07/owl#qualifiedCardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ]
+}, {
+  "@id" : "_:genid51",
+  "@type" : [ "http://www.w3.org/2003/11/swrl#ClassAtom" ],
+  "http://www.w3.org/2003/11/swrl#argument1" : [ {
+    "@id" : "urn:swrl:var#i"
+  } ],
+  "http://www.w3.org/2003/11/swrl#classPredicate" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#IncidentWithCorrectiveAction"
+  } ]
+}, {
+  "@id" : "_:genid52",
+  "@type" : [ "http://www.w3.org/2003/11/swrl#Imp" ],
+  "http://www.w3.org/2003/11/swrl#body" : [ {
+    "@list" : [ {
+      "@id" : "_:genid56"
+    }, {
+      "@id" : "_:genid54"
+    } ]
+  } ],
+  "http://www.w3.org/2003/11/swrl#head" : [ {
+    "@list" : [ {
+      "@id" : "_:genid58"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid54",
+  "@type" : [ "http://www.w3.org/2003/11/swrl#IndividualPropertyAtom" ],
+  "http://www.w3.org/2003/11/swrl#argument1" : [ {
+    "@id" : "urn:swrl:var#d"
+  } ],
+  "http://www.w3.org/2003/11/swrl#argument2" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#ClassIII"
+  } ],
+  "http://www.w3.org/2003/11/swrl#propertyPredicate" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasRiskClass"
+  } ]
+}, {
+  "@id" : "_:genid56",
+  "@type" : [ "http://www.w3.org/2003/11/swrl#ClassAtom" ],
+  "http://www.w3.org/2003/11/swrl#argument1" : [ {
+    "@id" : "urn:swrl:var#d"
+  } ],
+  "http://www.w3.org/2003/11/swrl#classPredicate" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MedicalDevice"
+  } ]
+}, {
+  "@id" : "_:genid58",
+  "@type" : [ "http://www.w3.org/2003/11/swrl#ClassAtom" ],
+  "http://www.w3.org/2003/11/swrl#argument1" : [ {
+    "@id" : "urn:swrl:var#d"
+  } ],
+  "http://www.w3.org/2003/11/swrl#classPredicate" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#HighRiskDevice"
+  } ]
+}, {
+  "@id" : "_:genid59",
+  "@type" : [ "http://www.w3.org/2003/11/swrl#Imp" ],
+  "http://www.w3.org/2003/11/swrl#body" : [ {
+    "@list" : [ {
+      "@id" : "_:genid63"
+    }, {
+      "@id" : "_:genid61"
+    } ]
+  } ],
+  "http://www.w3.org/2003/11/swrl#head" : [ {
+    "@list" : [ {
+      "@id" : "_:genid65"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid6",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AllDisjointClasses" ],
+  "http://www.w3.org/2002/07/owl#members" : [ {
+    "@list" : [ {
+      "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#ActionStatus"
+    }, {
+      "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#CompetentAuthority"
+    }, {
+      "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#CorrectiveAction"
+    }, {
+      "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#CorrectiveActionType"
+    }, {
+      "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Country"
+    }, {
+      "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#DeviceType"
+    }, {
+      "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Incident"
+    }, {
+      "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#IncidentType"
+    }, {
+      "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Manufacturer"
+    }, {
+      "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MedicalDevice"
+    }, {
+      "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#ProbabilityLevel"
+    }, {
+      "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Regulation"
+    }, {
+      "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Risk"
+    }, {
+      "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#RiskCategory"
+    }, {
+      "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#RiskClass"
+    }, {
+      "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#SeverityLevel"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid61",
+  "@type" : [ "http://www.w3.org/2003/11/swrl#IndividualPropertyAtom" ],
+  "http://www.w3.org/2003/11/swrl#argument1" : [ {
+    "@id" : "urn:swrl:var#i"
+  } ],
+  "http://www.w3.org/2003/11/swrl#argument2" : [ {
+    "@id" : "urn:swrl:var#d"
+  } ],
+  "http://www.w3.org/2003/11/swrl#propertyPredicate" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#involvesDevice"
+  } ]
+}, {
+  "@id" : "_:genid63",
+  "@type" : [ "http://www.w3.org/2003/11/swrl#ClassAtom" ],
+  "http://www.w3.org/2003/11/swrl#argument1" : [ {
+    "@id" : "urn:swrl:var#i"
+  } ],
+  "http://www.w3.org/2003/11/swrl#classPredicate" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Incident"
+  } ]
+}, {
+  "@id" : "_:genid65",
+  "@type" : [ "http://www.w3.org/2003/11/swrl#ClassAtom" ],
+  "http://www.w3.org/2003/11/swrl#argument1" : [ {
+    "@id" : "urn:swrl:var#d"
+  } ],
+  "http://www.w3.org/2003/11/swrl#classPredicate" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#DeviceWithIncident"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Ontology" ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#ActionStatus",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Entity"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#ActiveDevice",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MedicalDevice"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#ClassIII",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#RiskClass"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#CompetentAuthority",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Entity"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#ContaminationRisk",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Risk"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#CorrectiveAction",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "Class used to represent a field safety corrective action linked to a reported incident."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "Corrective action"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Entity"
+  }, {
+    "@id" : "_:genid1"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#CorrectiveActionType",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Entity"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Country",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Entity"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#CybersecurityRisk",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Risk"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#DEV_001",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasDeviceId" : [ {
+    "@value" : "DEV-001"
+  } ],
+  "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasDeviceName" : [ {
+    "@value" : "HeartMate 3 LVAD"
+  } ],
+  "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasManufacturer" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MAN_001"
+  } ],
+  "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasRiskClass" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#ClassIII"
+  } ],
+  "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasUdiDi" : [ {
+    "@value" : "(01)00380740009095"
+  } ],
+  "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#isActive" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "true"
+  } ],
+  "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#isImplantable" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "true"
+  } ],
+  "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#regulatedUnder" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MDR"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#ImplantableActiveDevice"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#DeviceType",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Entity"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#DeviceWithIncident",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MedicalDevice"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#DiagnosticRisk",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Risk"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Entity",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#FSCA_001",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#correctsIncident" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#INC_001"
+  } ],
+  "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasActionDate" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#dateTime",
+    "@value" : "2024-02-01T00:00:00"
+  } ],
+  "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasActionStatus" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Open"
+  } ],
+  "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasFscaId" : [ {
+    "@value" : "FSCA-001"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#SafetyAlert"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#HighRiskDevice",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MedicalDevice"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#INC_001",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#associatedWithRisk" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#RSK_003"
+  } ],
+  "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasCorrectiveActionTaken" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "true"
+  } ],
+  "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasIncidentId" : [ {
+    "@value" : "INC-001"
+  } ],
+  "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasReportDate" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#dateTime",
+    "@value" : "2024-01-15T00:00:00"
+  } ],
+  "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#involvesDevice" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#DEV_001"
+  } ],
+  "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#reportedByManufacturer" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MAN_001"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#SeriousIncident"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#ImplantableActiveDevice",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class", "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MedicalDevice"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#ImplantableDevice",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MedicalDevice"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#InSituCorrection",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#CorrectiveAction"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#InVitroDiagnosticDevice",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MedicalDevice"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Incident",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "Class used to represent a reported incident associated with a medical device."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "Incident"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Entity"
+  }, {
+    "@id" : "_:genid2"
+  }, {
+    "@id" : "_:genid3"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#IncidentType",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Entity"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#IncidentWithCorrectiveAction",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Incident"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#InfectionRisk",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Risk"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#InjuryRisk",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Risk"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Ireland",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Country"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso" : [ {
+    "@id" : "http://dbpedia.org/resource/Republic_of_Ireland"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MAN_001",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasEudamedSrn" : [ {
+    "@value" : "IE-MF-000000001"
+  } ],
+  "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasManufacturerId" : [ {
+    "@value" : "MAN-001"
+  } ],
+  "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasManufacturerName" : [ {
+    "@value" : "Medtronic plc"
+  } ],
+  "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#locatedInCountry" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Ireland"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Manufacturer"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso" : [ {
+    "@id" : "http://dbpedia.org/resource/Medtronic"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MDR",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Regulation"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MalfunctionRisk",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Risk"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Manufacturer",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Entity"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MaterialRisk",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Risk"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MedicalDevice",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "Class used to represent a medical device included in the CSV catalogue."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "Medical device"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso" : [ {
+    "@id" : "http://dbpedia.org/resource/Medical_device"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Entity"
+  }, {
+    "@id" : "_:genid4"
+  }, {
+    "@id" : "_:genid5"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#NearMissIncident",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Incident"
+  } ],
+  "http://www.w3.org/2002/07/owl#disjointWith" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#SeriousIncident"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Open",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#ActionStatus"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#ProbabilityLevel",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Entity"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#RSK_003",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasImdrfCode" : [ {
+    "@value" : "A1501"
+  } ],
+  "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasRiskId" : [ {
+    "@value" : "RSK-003"
+  } ],
+  "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasRiskName" : [ {
+    "@value" : "Thrombosis - device-related"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Risk"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#RadiationRisk",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Risk"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Recall",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#CorrectiveAction"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Regulation",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Entity"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Risk",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Entity"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#RiskCategory",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Entity"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#RiskClass",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Entity"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#SafetyAlert",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#CorrectiveAction"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#SelfTestDevice",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MedicalDevice"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#SeriousIncident",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Incident"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#SeverityLevel",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Entity"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#SingleUseDevice",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MedicalDevice"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#SoftwareRisk",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Risk"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#UserNotice",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#CorrectiveAction"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#affectsDeviceType",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Risk"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#DeviceType"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topObjectProperty"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#associatedWithRisk",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Incident"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Risk"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topObjectProperty"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#correctsIncident",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#CorrectiveAction"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Incident"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topObjectProperty"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasActionDate",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#CorrectiveAction"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#dateTime"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasActionStatus",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#CorrectiveAction"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#ActionStatus"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topObjectProperty"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasActionType",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#CorrectiveAction"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#CorrectiveActionType"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topObjectProperty"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasAuthorizationNumber",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Manufacturer"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasClosureDate",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#CorrectiveAction"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#dateTime"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasContactEmail",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Manufacturer"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasCorrectiveActionDescription",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#CorrectiveAction"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasCorrectiveActionTaken",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Incident"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#boolean"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasCountriesAffected",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#CorrectiveAction"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasDetectionDate",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Incident"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#dateTime"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasDeviceId",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MedicalDevice"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasDeviceName",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MedicalDevice"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasDeviceType",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MedicalDevice"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#DeviceType"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topObjectProperty"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasDevicesAffected",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#CorrectiveAction"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasEudamedFscaReference",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#CorrectiveAction"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasEudamedSrn",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Manufacturer"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasEventDate",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Incident"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#dateTime"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasFscaId",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#CorrectiveAction"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasImdrfCode",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Risk"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasIncidentDescription",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Incident"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasIncidentId",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Incident"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasIncidentType",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Incident"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#IncidentType"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topObjectProperty"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasIntendedPurpose",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MedicalDevice"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasManufacturer",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MedicalDevice"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Manufacturer"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topObjectProperty"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasManufacturerId",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Manufacturer"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasManufacturerName",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Manufacturer"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasOutcome",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Incident"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasPatientAge",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Incident"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#integer"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasPatientSex",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Incident"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasProbability",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Risk"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#ProbabilityLevel"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topObjectProperty"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasReportDate",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Incident"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#dateTime"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasRiskCategory",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Risk"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#RiskCategory"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topObjectProperty"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasRiskClass",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MedicalDevice"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#RiskClass"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topObjectProperty"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasRiskDescription",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Risk"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasRiskId",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Risk"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasRiskName",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Risk"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasScope",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#CorrectiveAction"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasSeverity",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Risk"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#SeverityLevel"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topObjectProperty"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#hasUdiDi",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MedicalDevice"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#involvesDevice",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Incident"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MedicalDevice"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topObjectProperty"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#isActive",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MedicalDevice"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#boolean"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#isIVD",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MedicalDevice"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#boolean"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#isImplantable",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MedicalDevice"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#boolean"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#isReusable",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MedicalDevice"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#boolean"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#locatedInCountry",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Manufacturer"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Country"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topObjectProperty"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#regulatedUnder",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#MedicalDevice"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Regulation"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topObjectProperty"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#reportedByManufacturer",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Incident"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Manufacturer"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topObjectProperty"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#reportedInCountry",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Incident"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Country"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topObjectProperty"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#supervisedByAuthority",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#Manufacturer"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.semanticweb.org/igres/ontologies/2026/3/untitled-ontology-5#CompetentAuthority"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topObjectProperty"
+  } ]
+}, {
+  "@id" : "urn:swrl:var#a",
+  "@type" : [ "http://www.w3.org/2003/11/swrl#Variable" ]
+}, {
+  "@id" : "urn:swrl:var#d",
+  "@type" : [ "http://www.w3.org/2003/11/swrl#Variable" ]
+}, {
+  "@id" : "urn:swrl:var#i",
+  "@type" : [ "http://www.w3.org/2003/11/swrl#Variable" ]
+} ]
